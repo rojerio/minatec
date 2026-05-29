@@ -1,0 +1,81 @@
+/* =========================================
+   Reset Básico (Remove margens padrão do navegador)
+   ========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  width: 100%; /* Garante que o site ocupe a tela inteira */
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f4f4f9;
+}
+
+/* =========================================
+   Estilos do Navbar
+   ========================================= */
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 20px 40px; 
+  background-color: #f5f5f5; 
+  width: 96%; 
+  margin: 2%;
+  margin-bottom: 0;
+  margin-top: 1%;
+  border-radius: 15px; /* Bordas arredondadas */
+  
+  /* Adicione a sombra aqui: */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo da Logo */
+.navbar-logo a {
+  color: #eca4da;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Caixa dos Links de Navegação */
+.navbar-links {
+  display: flex;
+  gap: 30px; /* ISSO GERA O ESPAÇAMENTO ENTRE OS LINKS */
+}
+
+/* Estilo de cada link individualmente */
+.nav-link {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #e94560; /* Muda de cor ao passar o mouse */
+}
+
+/* =========================================
+   Responsividade (Telas de Celulares e Tablets)
+   ========================================= */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column; /* Muda de lado-a-lado para empilhado (logo em cima, links embaixo) */
+    padding: 15px; /* Reduz o espaçamento interno do menu */
+    gap: 15px; /* Cria um espacinho entre a logo e a lista de links */
+  }
+
+  .navbar-links {
+    flex-wrap: wrap; /* Permite que os links pulem para a linha de baixo se não couberem na tela */
+    justify-content: center; /* Mantém os links bem no centro */
+    gap: 15px; /* Reduz o espaço entre os links para caberem melhor */
+  }
+
+  .nav-link {
+    font-size: 14px; /* Deixa a fonte ligeiramente menor em celulares */
+  }
+}

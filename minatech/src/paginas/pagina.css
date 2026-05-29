@@ -1,0 +1,12 @@
+.card {
+      background-color: #ffffff; /* Fundo branco para o cartão destacar do fundo cinza */
+  width: 98%; /* Mesma largura da sua Navbar */
+  margin: 1% auto 2%; /* 1% em cima, centralizado nas laterais, 2% embaixo */
+  padding: 40px; /* Espaçamento interno para o conteúdo não grudar nas bordas */
+  border-radius: 15px; /* Mesmo arredondamento da Navbar */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Mesma sombra suave da Navbar */
+  
+  /* Opcional: Garante que o cartão ocupe um bom espaço na tela 
+     mesmo se a página tiver pouco texto */
+  min-height: 75vh; 
+}
